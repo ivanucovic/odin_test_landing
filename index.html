@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Odin Project - Landing Page</title>
+    <!-- Link to our external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Importing the Roboto font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 
+      Header Section 
+      Contains the logo and the main navigation links.
+      We use the <header> tag for semantic meaning.
+    -->
+    <header class="header">
+        <!-- 
+          .container keeps content centered and constrained to a max-width 
+          so it doesn't stretch too wide on huge screens.
+        -->
+        <div class="container header-container">
+            <div class="logo">Header Logo</div>
+            <nav>
+                <!-- Unordered list (ul) is standard for navigation menus -->
+                <ul class="nav-links">
+                    <li><a href="#">header link one</a></li>
+                    <li><a href="#">header link two</a></li>
+                    <li><a href="#">header link three</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 
+      Hero Section 
+      This is the main "above the fold" content. 
+      It typically contains a big headline, subtext, a main CTA button, and a hero image.
+    -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>This website is awesome</h1>
+                <p>This website has some subtext that goes here under the main title. It's a smaller font and the color is lower contrast</p>
+                <!-- 'btn' is a common class for buttons, 'btn-primary' styles it as the main action -->
+                <button class="btn btn-primary">Sign up</button>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder-image">
+                    this is a placeholder for an image
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+      Information Section 
+      Displays a list of items or features.
+    -->
+    <section class="info">
+        <div class="container">
+            <h2>Some random information.</h2>
+            <!-- A container for the cards to layout them horizontally -->
+            <div class="info-cards">
+                <!-- Individual Cards -->
+                <div class="card">
+                    <div class="card-image"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="card">
+                    <div class="card-image"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="card">
+                    <div class="card-image"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+                <div class="card">
+                    <div class="card-image"></div>
+                    <p>this is some subtext under an illustration or image</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+      Quote Section 
+      A simple section to highlight a testimonial or quote.
+    -->
+    <section class="quote">
+        <div class="container quote-container">
+            <!-- <blockquote> is the semantic tag for quoting text -->
+            <blockquote>
+                This is an inspiring quote, or a testimonial from a customer. Maybe it's just filling up space, or maybe people will actually read it. Who knows? All I know is that it looks nice.
+            </blockquote>
+            <p class="quote-author">-Thor, God of Thunder</p>
+        </div>
+    </section>
+
+    <!-- 
+      Call to Action (CTA) Section 
+      A final push for the user to take action (Sign up).
+    -->
+    <section class="cta">
+        <div class="container cta-container">
+            <div class="cta-text">
+                <h3>Call to action! It's time!</h3>
+                <p>Sign up for our product by clicking that button right over there!</p>
+            </div>
+            <button class="btn btn-secondary">Sign up</button>
+        </div>
+    </section>
+
+    <!-- 
+      Footer Section 
+      Standard footer area for copyright and links.
+    -->
+    <footer class="footer">
+        <p>Copyright © The Odin Project 2021</p>
+    </footer>
+</body>
+</html>
